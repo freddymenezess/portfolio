@@ -1,0 +1,43 @@
+{
+  "Banner": {
+    "p": "Olá, sou o Freddy!",
+    "description": "Construo aplicações web completas, da interface à base de dados, com foco em qualidade e segurança."
+  },
+  "HeroButtons": {
+    "projects": "Ver Projetos",
+    "contact": "Falar comigo"
+  },
+  "Services": {
+    "title": "Como posso ajudar-te?",
+    "items": {
+      "frontend": {
+        "title": "Desenvolvimento Frontend",
+        "description": "Criação de interfaces claras, responsivas e acessíveis, com atenção ao desempenho e à experiência de utilização."
+      },
+      "backend": {
+        "title": "Desenvolvimento Backend",
+        "description": "Desenvolvimento de APIs, bases de dados e autenticação, com foco na segurança e na integridade dos dados."
+      },
+      "fullstack": {
+        "title": "Desenvolvimento Full Stack",
+        "description": "Condução do projeto de ponta a ponta, do planeamento à publicação, com coerência entre a interface e o servidor."
+      }
+    }
+  },
+  "PreferencesMenu": {
+    "title": "Preferências",
+    "theme": "Tema",
+    "light": "Claro",
+    "dark": "Escuro",
+    "system": "Sistema",
+    "language": "Idioma",
+    "portuguese": "Português",
+    "english": "Inglês"
+  },
+  "NavLinks": {
+    "home": "Início",
+    "services": "Serviços",
+    "projects": "Projetos",
+    "contact": "Contacto"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "Banner": {
+    "p": "Hello, I'm Freddy!",
+    "description": "I build complete web applications, from the interface to the database, with a focus on quality and security."
+  },
+  "HeroButtons": {
+    "projects": "View Projects",
+    "contact": "Get in Touch"
+  },
+  "Services": {
+    "title": "How can I help you?",
+    "items": {
+      "frontend": {
+        "title": "Frontend Development",
+        "description": "Creation of clear, responsive and accessible interfaces, with attention to performance and user experience."
+      },
+      "backend": {
+        "title": "Backend Development",
+        "description": "Development of APIs, databases and authentication, with a focus on security and data integrity."
+      },
+      "fullstack": {
+        "title": "Full Stack Development",
+        "description": "End-to-end project management, from planning to deployment, with consistency between the interface and the server."
+      }
+    }
+  },
+  "PreferencesMenu": {
+    "title": "Preferences",
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "language": "Language",
+    "portuguese": "Portuguese",
+    "english": "English"
+  },
+  "NavLinks": {
+    "home": "Home",
+    "services": "Services",
+    "projects": "Projects",
+    "contact": "Contact"
+  }
+}
