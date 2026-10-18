@@ -41,6 +41,23 @@
     "contact": "Contact"
   },
   "Projects": {
-    "title": "Projects"
+    "title": "Projects",
+    "subtitle": "Some of the projects I've been working on.",
+    "viewCode": "View {title} source code on GitHub",
+    "viewLive": "View {title} live demo",
+    "items": {
+      "portfolio": {
+        "title": "Personal Portfolio",
+        "description": "A portfolio built to showcase my projects, skills, and services."
+      },
+      "dashboard": {
+        "title": "Dashboard",
+        "description": "A management interface with reusable components and a responsive experience."
+      },
+      "landing-page": {
+        "title": "Landing Page",
+        "description": "A presentation page focused on user experience and animations."
+      }
+    }
   }
 }

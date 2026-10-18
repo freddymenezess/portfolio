@@ -21,7 +21,7 @@ export function NavLinks({ className }: { className?: string }) {
 
   return (
     <nav
-      className={`flex flex-col items-stretch gap-6 bg-sidebar py-6 text-sidebar-foreground lg:flex-row lg:bg-transparent ${className || ""}`}
+      className={`flex flex-col items-stretch gap-6 bg-sidebar py-6 text-sidebar-foreground md:flex-row md:bg-transparent ${className || ""}`}
     >
       {links.map((link) => {
         const isActive = active === link.href.slice(1)

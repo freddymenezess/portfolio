@@ -1,4 +1,4 @@
-import { Geist, Geist_Mono, Inter, JetBrains_Mono } from "next/font/google"
+import { Geist, Inter, Space_Grotesk } from "next/font/google"
 
 import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
@@ -9,7 +9,7 @@ const geistHeading = Geist({ subsets: ["latin"], variable: "--font-heading" })
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans" })
 
-const fontMono = JetBrains_Mono({
+const fontMono = Space_Grotesk({
   subsets: ["latin"],
   variable: "--font-mono",
 })

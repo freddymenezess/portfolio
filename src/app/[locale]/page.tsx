@@ -1,6 +1,7 @@
 import Header from "@/components/layout/header"
 import Banner from "@/components/layout/banner"
 import Services from "@/components/layout/services"
+import Projects from "@/components/layout/projects"
 
 export default function Page() {
   return (
@@ -8,6 +9,7 @@ export default function Page() {
       <Header />
       <Banner id="home" className="min-h-[calc(100svh-3.5rem)]" />
       <Services id="services" />
+      <Projects id="projects" />
     </>
   )
 }

@@ -20,7 +20,7 @@ export function ServiceCards() {
   const t = useTranslations("Services")
 
   return (
-    <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
+    <div className="grid grid-cols-1 justify-items-center gap-6 lg:grid-cols-3">
       {services.map(({ key, icon: Icon }, index) => (
         <motion.div
           key={key}

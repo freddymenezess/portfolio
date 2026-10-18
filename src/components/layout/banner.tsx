@@ -9,7 +9,7 @@ export default function Banner({ id, className }: { id: string, className?: stri
   return (
     <Container
       id={id}
-      className={`flex flex-1 flex-col items-center justify-between gap-6 pt-2 lg:flex-row ${className || ""}`}
+      className={`flex flex-1 flex-col items-center justify-between gap-6 pt-2 md:pt-6 lg:flex-row ${className || ""}`}
     >
       {/* Conteúdo textual */}
       <div className="flex flex-col items-center gap-3 text-center lg:grow-0 lg:basis-[50%] lg:items-start md:gap-6 lg:text-start">

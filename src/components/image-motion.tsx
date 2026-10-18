@@ -17,7 +17,7 @@ export function ImageMotion() {
       }}
       className="shrink-0 p-6.5"
     >
-      <div className="relative size-60 sm:size-72 md:size-96">
+      <div className="relative size-60 sm:size-72 md:size-104">
         {/* Outer ring */}
         <motion.div
           animate={{

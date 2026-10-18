@@ -26,12 +26,13 @@ export default function Header() {
   useOutsideClick(headerRef, closeMenu)
 
   return (
-    <div ref={headerRef} className="sticky -top-px z-50">
-      <header
-        className={`flex h-14 items-center justify-between bg-transparent px-6 transition-colors duration-300 ${
-          isScrolled ? "border-b border-border/50 backdrop-blur-xl" : ""
-        }`}
-      >
+    <div
+      ref={headerRef}
+      className={`sticky -top-px z-50 h-14 bg-transparent ${
+        isScrolled ? "border-b border-border/50 backdrop-blur-xl" : ""
+      }`}
+    >
+      <header className="mx-auto flex h-14 max-w-7xl items-center justify-between bg-transparent px-6 transition-colors duration-300">
         <span className="font-mono font-bold">
           {displayedText}
 
@@ -50,15 +51,15 @@ export default function Header() {
           )}
         </span>
 
-        <NavLinks className="hidden lg:flex" />
+        <NavLinks className="hidden md:flex" />
 
         <div className="flex items-center gap-3">
           <PreferencesMenu />
-          <Separator orientation="vertical" className="lg:hidden" />
+          <Separator orientation="vertical" className="md:hidden" />
           <MenuButton
             isOpen={isOpen}
             onToggle={() => setIsOpen((open) => !open)}
-            className="lg:hidden"
+            className="md:hidden"
           />
         </div>
       </header>

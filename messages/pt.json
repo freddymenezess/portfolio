@@ -41,6 +41,25 @@
     "contact": "Contacto"
   },
   "Projects": {
-    "title": "Projectos"
+    "title": "Projetos em destaque",
+    "subtitle": "Alguns dos projetos em que tenho trabalhado.",
+    "viewCode": "Ver código de {title} no GitHub",
+    "viewLive": "Ver demonstração de {title}",
+    "viewCodeLabel": "Ver código",
+    "viewLiveLabel": "Ver projeto",
+    "items": {
+      "portfolio": {
+        "title": "Portfólio pessoal",
+        "description": "Um portfólio desenvolvido para apresentar os meus projetos, competências e serviços."
+      },
+      "dashboard": {
+        "title": "Dashboard",
+        "description": "Uma interface de gestão com componentes reutilizáveis e uma experiência responsiva."
+      },
+      "landing-page": {
+        "title": "Landing Page",
+        "description": "Uma página de apresentação com foco na experiência do utilizador e nas animações."
+      }
+    }
   }
 }
