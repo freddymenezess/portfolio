@@ -26,7 +26,9 @@ export default function Title({
       </motion.div>
 
       <h2 className="shrink-0 text-center text-xl font-semibold tracking-tight md:text-4xl lg:text-5xl">
+        <span className="text-primary">{"{ "}</span>
         {children}
+        <span className="text-primary">{" }"}</span>
       </h2>
 
       <motion.div
