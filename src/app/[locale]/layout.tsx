@@ -32,7 +32,7 @@ export default function RootLayout({
       )}
       data-scroll-behavior="smooth"
     >
-      <body>
+      <body className="md:text-base lg:text-lg">
         <ThemeProvider>
           <NextIntlClientProvider>{children}</NextIntlClientProvider>
         </ThemeProvider>

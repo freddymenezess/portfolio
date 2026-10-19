@@ -1,7 +1,7 @@
 {
   "Banner": {
     "p": "Hello, I'm Freddy!",
-    "description": "I build complete web applications, from the interface to the database, with a focus on quality and security."
+    "description": "Complete web applications construction, from the interface to the database, with a focus on quality and security."
   },
   "HeroButtons": {
     "projects": "View Projects",
@@ -36,12 +36,13 @@
   },
   "NavLinks": {
     "home": "Home",
+    "about": "About",
     "services": "Services",
     "projects": "Projects",
     "contact": "Contact"
   },
   "Projects": {
-    "title": "Projects",
+    "title": "Featured Projects",
     "subtitle": "Some of the projects I've been working on.",
     "viewCode": "View {title} source code on GitHub",
     "viewLive": "View {title} live demo",
@@ -59,5 +60,10 @@
         "description": "A presentation page focused on user experience and animations."
       }
     }
+  },
+  "About": {
+    "title": "About Me",
+    "firstDescription": "I am a fullstack developer with a focus on backend and I live in Luanda, Angola. Computer education at a technical level and I have a special interest in application security, the area I want to grow to.",
+    "secDescription": "At the moment I am developing the Lighthouse, a platform that connects young Angolans, and also Africans, to people who welcome them in other countries with affordable housing, and to those who can help them in the emigration process."
   }
 }

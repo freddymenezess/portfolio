@@ -1,5 +1,5 @@
 import { SectionContainer } from "@/components/container"
-import Title from "@/components/title"
+import { SectionTitle } from "@/components/section-title"
 import { ProjectList } from "@/components/projects/project-list"
 import { useTranslations } from "next-intl"
 
@@ -7,8 +7,8 @@ export default function Projects({ id }: { id: string }) {
   const t = useTranslations("Projects")
 
   return (
-    <SectionContainer id={id}>
-      <Title>{t("title")}</Title>
+    <SectionContainer id={id} section="secondary">
+      <SectionTitle>{t("title")}</SectionTitle>
       <ProjectList />
     </SectionContainer>
   )

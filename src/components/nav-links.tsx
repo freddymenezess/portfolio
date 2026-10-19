@@ -8,6 +8,7 @@ import { useActiveSection } from "@/hooks/use-active-section"
 
 const links = [
   { href: "#home", key: "home" },
+  { href: "#about", key: "about" },
   { href: "#services", key: "services" },
   { href: "#projects", key: "projects" },
   { href: "#contact", key: "contact" },
@@ -35,7 +36,7 @@ export function NavLinks({ className }: { className?: string }) {
           >
             <span
               className={cn(
-                "inline-block rounded-xl border-x-2 border-transparent px-4 py-1 transition-all duration-300 ease-in-out group-hover:text-sidebar-primary",
+                "inline-block rounded-xl border-x-2 border-transparent px-4 py-1 transition-all duration-300 ease-in-out group-hover:text-sidebar-primary lg:text-lg",
                 isActive && "border-x-primary text-sidebar-primary"
               )}
             >

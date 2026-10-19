@@ -33,7 +33,7 @@ export function ProjectCard({ project, index = 0 }: ProjectCardProps) {
       whileHover={{ y: -4 }}
       className="group/card h-full max-w-lg"
     >
-      <Card className="flex h-full flex-col gap-0 overflow-hidden rounded-xl border-border/60 bg-linear-to-br from-primary/6 via-card to-card p-0 shadow-sm transition-[border-color,box-shadow] duration-300 group-hover/card:border-primary/40 group-hover/card:shadow-lg group-hover/card:shadow-primary/5">
+      <Card className="flex h-full flex-col gap-0 overflow-hidden rounded-xl border-border/60 p-0 shadow-sm transition-[border-color,box-shadow] duration-300 group-hover/card:border-primary/40 group-hover/card:shadow-lg group-hover/card:shadow-primary/5">
         <ProjectHeader
           category={project.category}
           title={title}

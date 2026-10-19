@@ -42,7 +42,7 @@ export function PreferencesMenu() {
         className="flex size-10 items-center justify-center"
         aria-label={t("title")}
       >
-        <Cog6ToothIcon className="size-6" />
+        <Cog6ToothIcon className="size-6 lg:size-8" />
       </DropdownMenuTrigger>
 
       <DropdownMenuContent align="end" className="w-48">

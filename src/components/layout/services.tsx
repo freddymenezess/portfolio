@@ -1,15 +1,16 @@
 import { useTranslations } from "next-intl"
-import Title from "@/components/title"
+import { SectionTitle } from "@/components/section-title"
 import { ServiceCards } from "@/components/service-cards"
 import { SectionContainer } from "@/components/container"
+import { ServicesTimeline } from "@/components/service-timeline"
 
 export default function Services({ id }: { id: string }) {
   const t = useTranslations("Services")
 
   return (
-    <SectionContainer id={id} section="secondary">
-      <Title>{t("title")}</Title>
-      <ServiceCards />
+    <SectionContainer id={id}>
+      <SectionTitle>{t("title")}</SectionTitle>
+      <ServicesTimeline />
     </SectionContainer>
   )
 }

@@ -1,7 +1,7 @@
 {
   "Banner": {
     "p": "Olá, sou o Freddy!",
-    "description": "Construo aplicações web completas, da interface à base de dados, com foco em qualidade e segurança."
+    "description": "Construção de aplicações web completas, da interface à base de dados, com foco em qualidade e segurança."
   },
   "HeroButtons": {
     "projects": "Ver Projetos",
@@ -36,6 +36,7 @@
   },
   "NavLinks": {
     "home": "Início",
+    "about": "Sobre",
     "services": "Serviços",
     "projects": "Projetos",
     "contact": "Contacto"
@@ -61,5 +62,10 @@
         "description": "Uma página de apresentação com foco na experiência do utilizador e nas animações."
       }
     }
+  },
+  "About": {
+    "title": "Sobre Mim",
+    "firstDescription": "Sou desenvolvedor fullstack com foco em backend e vivo em Luanda, Angola. Ensino em Informática a nível técnico e tenho um interesse especial por segurança de aplicações, a área para onde quero crescer.",
+    "secDescription": "Neste momento estou a desenvolver o Farol, uma plataforma que liga jovens angolanos, e também africanos, a pessoas que os acolhem noutros países com moradia acessível, e a quem os possa ajudar no processo de emigração."
   }
 }

@@ -21,7 +21,7 @@ export function ServiceCard({
       transition={{ duration: 0.2 }}
       className="h-full"
     >
-      <Card className="max-w-lg group relative isolate h-full cursor-pointer gap-0 overflow-hidden rounded-xl border border-border/60 p-6 backdrop-blur-xl transition-all duration-300 hover:border-primary/40 hover:shadow-lg hover:shadow-primary/6">
+      <Card className="group relative isolate h-full max-w-lg cursor-pointer gap-0 overflow-hidden rounded-xl border border-border/60 bg-linear-to-br from-primary/6 via-card to-card p-6 backdrop-blur-xl transition-all duration-300 hover:border-primary/40 hover:shadow-lg hover:shadow-primary/6">
         {/* Brilho subtil no canto superior */}
         <div
           aria-hidden="true"
@@ -36,12 +36,12 @@ export function ServiceCard({
         )}
 
         {/* Título */}
-        <h3 className="mb-2 text-base font-semibold text-card-foreground transition-colors duration-200 group-hover:text-primary">
+        <h3 className="mb-2 text-base font-semibold text-card-foreground transition-colors duration-200 group-hover:text-primary md:text-lg lg:text-xl">
           {title}
         </h3>
 
         {/* Descrição */}
-        <p className="text-sm leading-relaxed text-muted-foreground">
+        <p className="text-sm leading-relaxed text-muted-foreground md:text-base">
           {description}
         </p>
       </Card>
