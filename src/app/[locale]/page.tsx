@@ -3,6 +3,7 @@ import Banner from "@/components/layout/banner"
 import About from "@/components/layout/about"
 import Services from "@/components/layout/services"
 import Projects from "@/components/layout/projects"
+import Contact from "@/components/layout/contact"
 
 export default function Page() {
   return (
@@ -12,6 +13,7 @@ export default function Page() {
       <About id="about" />
       <Services id="services" />
       <Projects id="projects" />
+      <Contact id="contact" />
     </>
   )
 }

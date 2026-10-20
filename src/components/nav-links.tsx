@@ -36,7 +36,7 @@ export function NavLinks({ className }: { className?: string }) {
           >
             <span
               className={cn(
-                "inline-block rounded-xl border-x-2 border-transparent px-4 py-1 transition-all duration-300 ease-in-out group-hover:text-sidebar-primary lg:text-lg",
+                "inline-block rounded-xl border-x-2 border-transparent px-4 py-1 transition-all duration-300 ease-in-out group-hover:text-sidebar-primary lg:text-base",
                 isActive && "border-x-primary text-sidebar-primary"
               )}
             >

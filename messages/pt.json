@@ -67,5 +67,26 @@
     "title": "Sobre Mim",
     "firstDescription": "Sou desenvolvedor fullstack com foco em backend e vivo em Luanda, Angola. Ensino em Informática a nível técnico e tenho um interesse especial por segurança de aplicações, a área para onde quero crescer.",
     "secDescription": "Neste momento estou a desenvolver o Farol, uma plataforma que liga jovens angolanos, e também africanos, a pessoas que os acolhem noutros países com moradia acessível, e a quem os possa ajudar no processo de emigração."
+  },
+  "Contact": {
+    "title": "Vamos Conversar?",
+    "form": {
+      "title": "Tens uma ideia? Fala-me sobre.",
+      "subtitle": "Insira os seus dados nos campos abaixo para enviar o email",
+      "errors": {
+        "nameRequired": "Por favor, digite o seu nome.",
+        "nameTooLong": "O nome é demasiado longo.",
+        "emailInvalid": "Por favor, digite um email válido.",
+        "messageRequired": "Por favor, digite uma mensagem.",
+        "messageTooLong": "A mensagem é demasiado longa."
+      },
+      "status": {
+        "checkFields": "Verifique os campos e tente novamente.",
+        "rateLimited": "Demasiadas mensagens. Tente novamente mais tarde.",
+        "unavailable": "Serviço de contacto indisponível.",
+        "sendFailed": "Não foi possível enviar. Tente novamente.",
+        "sent": "Mensagem enviada com sucesso."
+      }
+    }
   }
 }

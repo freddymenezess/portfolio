@@ -26,9 +26,9 @@ export function ProjectCard({ project, index = 0 }: ProjectCardProps) {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.15 }}
       transition={{
-        duration: 0.55,
-        delay: index * 0.12,
-        ease: [0.22, 1, 0.36, 1],
+        duration: 0.7,
+        delay: 0.15,
+        ease: "easeOut",
       }}
       whileHover={{ y: -4 }}
       className="group/card h-full max-w-lg"

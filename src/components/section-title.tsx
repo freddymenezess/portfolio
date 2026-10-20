@@ -25,7 +25,7 @@ export function SectionTitle({
         <Separator className="h-px bg-linear-to-r from-transparent via-primary/40 to-primary/40" />
       </motion.div>
 
-      <h2 className="font-mono shrink-0 text-center text-2xl font-semibold tracking-tight md:text-4xl lg:text-5xl">
+      <h2 className="font-mono shrink-0 text-center text-2xl font-bold tracking-tight md:text-4xl lg:text-5xl">
         <span className="text-primary">{"{ "}</span>
         {children}
         <span className="text-primary">{" }"}</span>

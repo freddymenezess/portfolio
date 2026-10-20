@@ -1,3 +1,6 @@
+"use client"
+
+import { motion } from "framer-motion"
 import { SectionContainer } from "@/components/container"
 import { SectionTitle } from "@/components/section-title"
 import { useTranslations } from "next-intl"
@@ -9,12 +12,34 @@ export default function About({ id }: { id: string }) {
   return (
     <SectionContainer id={id} section="secondary">
       <SectionTitle>{t("title")}</SectionTitle>
+
       <div className="mx-auto flex flex-col gap-12 max-lg:max-w-150 lg:flex-row">
-        <div className="text-sm lg:shrink-0 lg:grow-0 lg:basis-[50%] lg:text-lg">
+        {/* Descrição — surge pela esquerda */}
+        <motion.div
+          initial={{ opacity: 0, x: -40 }}
+          whileInView={{ opacity: 1, x: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.7, ease: "easeOut" }}
+          className="text-sm lg:shrink-0 lg:grow-0 lg:basis-[50%] lg:text-lg"
+        >
           <p className="mb-2">{t("firstDescription")}</p>
           <p>{t("secDescription")}</p>
-        </div>
-        <Skills />
+        </motion.div>
+
+        {/* Skills — surge pela direita */}
+        <motion.div
+          initial={{ opacity: 0, x: 40 }}
+          whileInView={{ opacity: 1, x: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{
+            duration: 0.7,
+            delay: 0.15,
+            ease: "easeOut",
+          }}
+          className="min-w-0"
+        >
+          <Skills />
+        </motion.div>
       </div>
     </SectionContainer>
   )

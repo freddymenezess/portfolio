@@ -65,5 +65,24 @@
     "title": "About Me",
     "firstDescription": "I am a fullstack developer with a focus on backend and I live in Luanda, Angola. Computer education at a technical level and I have a special interest in application security, the area I want to grow to.",
     "secDescription": "At the moment I am developing the Lighthouse, a platform that connects young Angolans, and also Africans, to people who welcome them in other countries with affordable housing, and to those who can help them in the emigration process."
+  },
+  "Contact": {
+    "title": "Let's tolk?",
+    "form": {
+      "errors": {
+        "nameRequired": "Please enter your name.",
+        "nameTooLong": "The name is too long.",
+        "emailInvalid": "Please enter a valid email.",
+        "messageRequired": "Please enter a message.",
+        "messageTooLong": "The message is too long."
+      },
+      "status": {
+        "checkFields": "Please check the fields and try again.",
+        "rateLimited": "Too many messages. Please try again later.",
+        "unavailable": "Contact service unavailable.",
+        "sendFailed": "Could not send. Please try again.",
+        "sent": "Message sent successfully."
+      }
+    }
   }
 }
