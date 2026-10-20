@@ -69,6 +69,17 @@
   "Contact": {
     "title": "Let's tolk?",
     "form": {
+      "title": "Do you have an idea? Tell me about it.",
+      "subtitle": "Enter your details in the fields below to send the email",
+      "placeholders": {
+        "textarea": "Type your message here",
+        "email": "email@examplo.com"
+      },
+      "fields": {
+        "name": "Name",
+        "message": "Message",
+        "sendButton": "Send Message"
+      },
       "errors": {
         "nameRequired": "Please enter your name.",
         "nameTooLong": "The name is too long.",

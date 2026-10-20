@@ -6,6 +6,8 @@ import { headers } from "next/headers"
 import { getTranslations } from "next-intl/server"
 import { Ratelimit } from "@upstash/ratelimit"
 import { Redis } from "@upstash/redis"
+import { hasLocale } from "next-intl"
+import { routing } from "@/i18n/routing"
 
 const ratelimit = new Ratelimit({
   redis: Redis.fromEnv(),
@@ -21,9 +23,17 @@ export type State = {
     email?: string[]
     message?: string[]
   }
-  message?: string
+  values?: {
+    name?: string
+    email?: string
+    message?: string
+  }
+  message?: string | null
   success?: boolean
 }
+
+const getString = (value: FormDataEntryValue | null) =>
+  typeof value === "string" ? value : ""
 
 export async function sendContact(
   _prevState: State,
@@ -32,7 +42,12 @@ export async function sendContact(
   // Campo escondido: só os robôs o preenchem
   if (formData.get("website")) return { success: true }
 
-  const t = await getTranslations("Contact.form")
+  const rawLocale = formData.get("locale")
+  const locale = hasLocale(routing.locales, rawLocale)
+    ? rawLocale
+    : routing.defaultLocale
+
+  const t = await getTranslations({ locale, namespace: "Contact.form" })
 
   const FormSchema = z.object({
     name: z
@@ -48,16 +63,19 @@ export async function sendContact(
       .max(2000, t("errors.messageTooLong")),
   })
 
-  const parsed = FormSchema.safeParse({
-    name: formData.get("name"),
-    email: formData.get("email"),
-    message: formData.get("message"),
-  })
+    const values = {
+      name: getString(formData.get("name")),
+      email: getString(formData.get("email")),
+      message: getString(formData.get("message")),
+    }
+
+  const parsed = FormSchema.safeParse(values)
 
   if (!parsed.success) {
     return {
       errors: z.flattenError(parsed.error).fieldErrors,
       message: t("status.checkFields"),
+      values,
     }
   }
 
@@ -69,13 +87,13 @@ export async function sendContact(
 
   try {
     const { success } = await ratelimit.limit(ip)
-    if (!success) return { message: t("status.rateLimited") }
+    if (!success) return { message: t("status.rateLimited"), values }
   } catch {
     // se o Upstash falhar, deixa passar para não perder mensagens reais
   }
 
   const to = process.env.CONTACT_TO_EMAIL
-  if (!to) return { message: t("status.unavailable") }
+  if (!to) return { message: t("status.unavailable"), values }
 
   const { name, email, message } = parsed.data
   const safeName = name.replace(/[\r\n]+/g, " ")
@@ -88,7 +106,10 @@ export async function sendContact(
     text: `Nome: ${safeName}\nEmail: ${email}\n\n${message}`,
   })
 
-  if (error) return { message: t("status.sendFailed") }
+  if (error) {
+    console.error("Resend:", error)
+    return { message: t("status.sendFailed"), values }
+  }
 
   return { success: true, message: t("status.sent") }
 }

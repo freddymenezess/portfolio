@@ -73,6 +73,15 @@
     "form": {
       "title": "Tens uma ideia? Fala-me sobre.",
       "subtitle": "Insira os seus dados nos campos abaixo para enviar o email",
+      "fields": {
+        "name": "Nome",
+        "message": "Mensagem",
+        "sendButton": "Enviar Mensagem"
+      },
+      "placeholders": {
+        "email": "email@exemplo.com",
+        "textarea": "Escreva aqui a sua mensagem"
+      },
       "errors": {
         "nameRequired": "Por favor, digite o seu nome.",
         "nameTooLong": "O nome é demasiado longo.",
