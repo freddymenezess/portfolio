@@ -10,10 +10,10 @@ export default function About({ id }: { id: string }) {
   const t = useTranslations("About")
 
   return (
-    <SectionContainer id={id} section="secondary">
+    <SectionContainer id={id}>
       <SectionTitle>{t("title")}</SectionTitle>
 
-      <div className="mx-auto flex flex-col gap-12 max-lg:max-w-150 lg:flex-row">
+      <div className="mx-auto flex flex-col gap-12 max-xl:max-w-150 xl:flex-row">
         {/* Descrição — surge pela esquerda */}
         <motion.div
           initial={{ opacity: 0, x: -40 }}

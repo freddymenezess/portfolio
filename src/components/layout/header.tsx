@@ -1,5 +1,6 @@
 "use client"
 
+import { cn } from "@/lib/utils"
 import { useCallback, useRef, useState } from "react"
 import { NavLinks } from "@/components/nav-links"
 import { NavMenu } from "@/components/nav-menu"
@@ -25,18 +26,18 @@ export default function Header() {
   return (
     <div
       ref={headerRef}
-      className={`sticky -top-px z-50 h-14 bg-background/60 ${
-        isScrolled ? "border-b border-border/50 backdrop-blur-xl" : ""
-      }`}
+      className={cn("sticky -top-px z-50 h-14 bg-transparent",
+        isScrolled && "bg-background/60 border-b border-border backdrop-blur-xl"
+      )}
     >
-      <header className="mx-auto flex h-14 max-w-7xl items-center justify-between bg-transparent px-6 transition-colors duration-300 md:text-base lg:text-lg">
+      <header className="mx-auto flex h-14 max-w-350 items-center justify-between bg-transparent px-6 transition-colors duration-300 md:text-base lg:text-lg">
         <Logo />
 
         <NavLinks className="hidden md:flex" />
 
         <div className="flex items-center gap-3">
           <PreferencesMenu />
-          <Separator orientation="vertical" className="bg-foreground md:hidden" />
+          <Separator orientation="vertical" className="bg-border md:hidden" />
           <MenuButton
             isOpen={isOpen}
             onToggle={() => setIsOpen((open) => !open)}

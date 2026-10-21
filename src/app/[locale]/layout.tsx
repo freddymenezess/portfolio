@@ -1,27 +1,67 @@
-import { Geist, Inter, Space_Grotesk } from "next/font/google"
-
 import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
 import { NextIntlClientProvider } from "next-intl"
+import { geistHeading, inter, fontMono } from "@/components/fonts"
 import { cn } from "@/lib/utils"
+import { notFound } from "next/navigation"
+import { hasLocale } from "next-intl"
+import { getTranslations } from "next-intl/server"
+import type { Metadata } from "next"
 
-const geistHeading = Geist({ subsets: ["latin"], variable: "--font-heading" })
+import { routing } from "@/i18n/routing"
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-sans" })
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL!
 
-const fontMono = Space_Grotesk({
-  subsets: ["latin"],
-  variable: "--font-mono",
-})
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>
+}): Promise<Metadata> {
+  const { locale } = await params
+  if (!hasLocale(routing.locales, locale)) notFound()
 
-export default function RootLayout({
+  const t = await getTranslations({ locale, namespace: "Metadata" })
+
+  return {
+    metadataBase: new URL(siteUrl),
+    title: t("title"),
+    description: t("description"),
+    authors: [{ name: "Freddy Menezes" }],
+    alternates: {
+      canonical: `/${locale}`,
+      languages: {
+        ...Object.fromEntries(routing.locales.map((l) => [l, `/${l}`])),
+        "x-default": `/${routing.defaultLocale}`,
+      },
+    },
+    openGraph: {
+      type: "website",
+      url: `/${locale}`,
+      siteName: "Freddy Menezes",
+      title: t("title"),
+      description: t("description"),
+      locale: locale === "pt" ? "pt_PT" : "en_US",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: t("title"),
+      description: t("description"),
+    },
+  }
+}
+
+export default async function RootLayout({
   children,
+  params,
 }: Readonly<{
   children: React.ReactNode
+  params: Promise<{ locale: string }>
 }>) {
+  const { locale } = await params
+
   return (
     <html
-      lang="pt"
+      lang={locale}
       suppressHydrationWarning
       className={cn(
         "box-border antialiased motion-safe:scroll-smooth",

@@ -1,39 +1,29 @@
 import { Container } from "@/components/container"
-import { HeroButtons } from "@/components/hero-buttons"
+import { BannerContent } from "@/components/banner-content"
 import { ImageMotion } from "@/components/image-motion"
-import { useTranslations } from "next-intl"
+import { Glow } from "@/components/glow"
+import { cn } from "@/lib/utils"
 
-export default function Banner({ id, className }: { id: string, className?: string }) {
-  const t = useTranslations("Banner")
+export default function Banner({
+  id,
+  className,
+}: {
+  id: string
+  className?: string
+}) {
 
   return (
-    <Container
-      id={id}
-      className={`flex flex-1 flex-col items-center justify-between gap-6 pt-2 md:pt-6 lg:flex-row ${className || ""}`}
-    >
-      {/* Conteúdo textual */}
-      <div className="flex flex-col items-center gap-3 text-center lg:grow-0 lg:basis-[50%] lg:items-start md:gap-6 lg:text-start">
-        <p className="text-sm">
-          {t("p")} {"\u{1F44B}"}
-        </p>
-
-        <h1 className="group text-6xl font-extrabold md:text-8xl">
-          <span className="text-primary">Fullstack</span>
-          <br />
-          Developer
-        </h1>
-
-        <p className="text-muted-foreground max-lg:max-w-md md:text-lg">
-          {t("description")}
-        </p>
-
-        <HeroButtons />
-      </div>
-
-      {/* Ocupa o espaço restante */}
-      <div className="flex flex-1 items-center justify-center lg:grow-0 lg:basis-[50%] lg:justify-end">
-        <ImageMotion />
-      </div>
-    </Container>
+    <section id={id} className="relative isolate overflow-x-clip">
+      <Glow className="inset-y-0 right-0 -z-10 hidden w-[55%] lg:block" />
+      <Container
+        className={cn("mx-auto flex min-h-[calc(100svh-3.5rem)] max-w-350 flex-1 flex-col items-center justify-start gap-4 overflow-hidden p-0 xl:h-[calc(100svh-3.5rem)] xl:flex-row xl:items-stretch xl:justify-between", className)}
+      >
+        <BannerContent />
+        {/* Imagem alinhada ao fundo */}
+        <div className="flex flex-1 flex-col">
+          <ImageMotion />
+        </div>
+      </Container>
+    </section>
   )
 }

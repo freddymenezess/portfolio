@@ -17,7 +17,7 @@ import { useLocale, useTranslations } from "next-intl"
 import { type State, sendContact } from "@/lib/actions"
 import { useActionState } from "react"
 
-export function Email() {
+export function EmailForm() {
   const locale = useLocale()
   const initialState: State = {
     errors: {},

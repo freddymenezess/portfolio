@@ -1,6 +1,11 @@
 {
+  "Metadata": {
+    "title": "Freddy Menezes | Full Stack Developer",
+    "description": "Portfólio de Freddy Menezes, developer fullstack em Luanda, Angola. Aplicações web completas, da interface à base de dados, com foco em qualidade e segurança."
+  },
   "Banner": {
     "p": "Olá, sou o Freddy!",
+    "subtitle": "Desenvolvedor Full Stack",
     "description": "Construção de aplicações web completas, da interface à base de dados, com foco em qualidade e segurança."
   },
   "HeroButtons": {

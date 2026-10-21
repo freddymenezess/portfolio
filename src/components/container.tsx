@@ -1,3 +1,5 @@
+import { cn } from "@/lib/utils"
+
 export function Container({
   id,
   children,
@@ -8,8 +10,11 @@ export function Container({
   className?: string
 }>) {
   return (
-    <section id={id} className="relative flex items-center justify-center scroll-mt-14">
-      <div className={`max-w-7xl p-6 ${className || ""}`}>{children}</div>
+    <section
+      id={id}
+      className="min-h-[calc(100svh-3.5rem)] relative flex scroll-mt-14"
+    >
+      <div className={cn("p-6", className)}>{children}</div>
     </section>
   )
 }
@@ -61,7 +66,10 @@ export function SectionContainer({
       )}
 
       <div
-        className={`relative z-10 flex grow-0 basis-7xl flex-col gap-16 lg:gap-32 ${className}`}
+        className={cn(
+          "relative z-10 flex grow-0 basis-7xl flex-col gap-16 lg:gap-32",
+          className
+        )}
       >
         {children}
       </div>

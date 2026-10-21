@@ -7,7 +7,7 @@ export default function Projects({ id }: { id: string }) {
   const t = useTranslations("Projects")
 
   return (
-    <SectionContainer id={id} section="secondary">
+    <SectionContainer id={id}>
       <SectionTitle>{t("title")}</SectionTitle>
       <ProjectList />
     </SectionContainer>

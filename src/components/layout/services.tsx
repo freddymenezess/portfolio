@@ -7,7 +7,7 @@ export default function Services({ id }: { id: string }) {
   const t = useTranslations("Services")
 
   return (
-    <SectionContainer id={id}>
+    <SectionContainer id={id} section="secondary">
       <SectionTitle>{t("title")}</SectionTitle>
       <ServicesTimeline />
     </SectionContainer>

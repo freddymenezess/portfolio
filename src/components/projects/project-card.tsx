@@ -14,7 +14,7 @@ interface ProjectCardProps {
   index?: number
 }
 
-export function ProjectCard({ project, index = 0 }: ProjectCardProps) {
+export function ProjectCard({ project }: ProjectCardProps) {
   const t = useTranslations("Projects")
 
   const title = t(`items.${project.id}.title`)
@@ -33,7 +33,15 @@ export function ProjectCard({ project, index = 0 }: ProjectCardProps) {
       whileHover={{ y: -4 }}
       className="group/card h-full max-w-lg"
     >
-      <Card className="flex h-full flex-col gap-0 overflow-hidden rounded-xl border-border/60 p-0 shadow-sm transition-[border-color,box-shadow] duration-300 group-hover/card:border-primary/40 group-hover/card:shadow-lg group-hover/card:shadow-primary/5">
+      <Card className="relative flex h-full flex-col gap-0 overflow-hidden rounded-xl border-border/60 p-0 shadow-sm transition-[border-color,box-shadow] duration-300 group-hover/card:border-primary/40 group-hover/card:shadow-lg group-hover/card:shadow-primary/5
+      bg-linear-to-br from-primary/[0.07] via-card/80 to-card/40
+        backdrop-blur-xl
+      ">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -top-16 -right-16 size-40 rounded-full bg-primary/8 blur-3xl transition-opacity duration-300"
+        />
+
         <ProjectHeader
           category={project.category}
           title={title}
