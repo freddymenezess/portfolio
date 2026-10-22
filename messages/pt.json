@@ -44,7 +44,8 @@
     "about": "Sobre",
     "services": "Serviços",
     "projects": "Projetos",
-    "contact": "Contacto"
+    "contact": "Contacto",
+    "navigation": "Navegação"
   },
   "Projects": {
     "title": "Projetos em destaque",
@@ -102,5 +103,10 @@
         "sent": "Mensagem enviada com sucesso."
       }
     }
+  },
+  "Footer": {
+    "socials": "Encontra-me em",
+    "rightsReserved": "Todos os direitos reservados.",
+    "backToTop": "Voltar ao topo"
   }
 }

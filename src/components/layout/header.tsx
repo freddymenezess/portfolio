@@ -27,7 +27,7 @@ export default function Header() {
     <div
       ref={headerRef}
       className={cn("sticky -top-px z-50 h-14 bg-transparent",
-        isScrolled && "bg-background/60 border-b border-border backdrop-blur-xl"
+        isScrolled && "bg-background/70 border-b border-border backdrop-blur-xl"
       )}
     >
       <header className="mx-auto flex h-14 max-w-350 items-center justify-between bg-transparent px-6 transition-colors duration-300 md:text-base lg:text-lg">

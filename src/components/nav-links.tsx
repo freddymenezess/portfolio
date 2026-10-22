@@ -6,7 +6,7 @@ import { useTranslations } from "next-intl"
 import { cn } from "@/lib/utils"
 import { useActiveSection } from "@/hooks/use-active-section"
 
-const links = [
+export const links = [
   { href: "#home", key: "home" },
   { href: "#about", key: "about" },
   { href: "#services", key: "services" },
@@ -22,7 +22,10 @@ export function NavLinks({ className }: { className?: string }) {
 
   return (
     <nav
-      className={`flex flex-col items-stretch gap-6 bg-sidebar py-6 text-sidebar-foreground md:flex-row md:bg-transparent ${className || ""}`}
+      className={cn(
+        "flex flex-col items-stretch gap-6 bg-sidebar py-6 text-sidebar-foreground md:flex-row md:bg-transparent",
+        className
+      )}
     >
       {links.map((link) => {
         const isActive = active === link.href.slice(1)

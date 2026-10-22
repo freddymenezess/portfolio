@@ -1,8 +1,8 @@
 {
   "Metadata": {
-  "title": "Freddy Menezes | Full Stack Developer",
-  "description": "Portfolio of Freddy Menezes, a fullstack developer based in Luanda, Angola. Complete web applications, from interface to database, focused on quality and security."
-},
+    "title": "Freddy Menezes | Full Stack Developer",
+    "description": "Portfolio of Freddy Menezes, a fullstack developer based in Luanda, Angola. Complete web applications, from interface to database, focused on quality and security."
+  },
   "Banner": {
     "p": "Hello, I'm Freddy!",
     "subtitle": "Full Stack Developer",
@@ -44,7 +44,8 @@
     "about": "About",
     "services": "Services",
     "projects": "Projects",
-    "contact": "Contact"
+    "contact": "Contact",
+    "navigation": "Navigation"
   },
   "Projects": {
     "title": "Featured Projects",
@@ -102,5 +103,10 @@
         "sent": "Message sent successfully."
       }
     }
+  },
+  "Footer": {
+    "socials": "Find me online",
+    "rightsReserved": "All rights reserved.",
+    "backToTop": "Back to top"
   }
 }

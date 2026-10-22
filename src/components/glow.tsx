@@ -1,4 +1,3 @@
-// components/glow.tsx
 import { cn } from "@/lib/utils"
 
 export function Glow({ className }: { className?: string }) {

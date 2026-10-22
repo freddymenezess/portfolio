@@ -10,7 +10,7 @@ export default function About({ id }: { id: string }) {
   const t = useTranslations("About")
 
   return (
-    <SectionContainer id={id}>
+    <SectionContainer id={id} className="overflow-x-clip">
       <SectionTitle>{t("title")}</SectionTitle>
 
       <div className="mx-auto flex flex-col gap-12 max-xl:max-w-150 xl:flex-row">

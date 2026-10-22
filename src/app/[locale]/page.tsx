@@ -4,6 +4,7 @@ import About from "@/components/layout/about"
 import Services from "@/components/layout/services"
 import Projects from "@/components/layout/projects"
 import Contact from "@/components/layout/contact"
+import Footer from "@/components/layout/footer"
 
 export default function Page() {
   return (
@@ -14,6 +15,7 @@ export default function Page() {
       <Services id="services" />
       <Projects id="projects" />
       <Contact id="contact" />
+      <Footer />
     </>
   )
 }
