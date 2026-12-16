@@ -39,16 +39,21 @@ export async function generateMetadata({
     },
     openGraph: {
       type: "website",
-      url: `/${locale}`,
-      siteName: "Freddy Menezes",
-      title: t("title"),
-      description: t("description"),
-      locale: locale === "pt" ? "pt_PT" : "en_US",
+      title: "Freddy | Fullstack Developer",
+      description:
+        "Construção de aplicações web completas, da interface à base de dados.",
+      images: [
+        {
+          url: "/og.jpg",
+          width: 1200,
+          height: 630,
+          alt: "Freddy, Fullstack Developer",
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",
-      title: t("title"),
-      description: t("description"),
+      images: ["/og.jpg"],
     },
   }
 }
