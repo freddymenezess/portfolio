@@ -31,12 +31,9 @@ export function ProjectCard({ project }: ProjectCardProps) {
         ease: "easeOut",
       }}
       whileHover={{ y: -4 }}
-      className="group/card h-full max-w-lg"
+      className="w-full max-w-md flex-1"
     >
-      <Card className="relative flex h-full flex-col gap-0 overflow-hidden rounded-xl border-border/60 p-0 shadow-sm transition-[border-color,box-shadow] duration-300 group-hover/card:border-primary/40 group-hover/card:shadow-lg group-hover/card:shadow-primary/5
-      bg-linear-to-br from-primary/[0.07] via-card/80 to-card/40
-        backdrop-blur-xl
-      ">
+      <Card className="group/card @container relative flex h-full flex-col gap-0 overflow-hidden bg-linear-to-br from-primary/[0.07] via-card/80 to-card/40 p-0 transition-[border-color,box-shadow] duration-300 group-hover/card:border-primary/40 group-hover/card:shadow-lg group-hover/card:shadow-primary/5">
         <div
           aria-hidden="true"
           className="pointer-events-none absolute -top-16 -right-16 size-40 rounded-full bg-primary/8 blur-3xl transition-opacity duration-300"

@@ -1,14 +1,17 @@
-import "./globals.css"
-import { ThemeProvider } from "@/components/theme-provider"
-import { NextIntlClientProvider } from "next-intl"
-import { geistHeading, inter, fontMono } from "@/components/fonts"
-import { cn } from "@/lib/utils"
-import { notFound } from "next/navigation"
 import { hasLocale } from "next-intl"
 import { getTranslations } from "next-intl/server"
+import { NextIntlClientProvider } from "next-intl"
+import { notFound } from "next/navigation"
+
+import "./globals.css"
+import Footer from "@/components/layout/footer"
+import { ThemeProvider } from "@/components/theme-provider"
+import { geistHeading, inter, fontMono } from "@/components/fonts"
+import { cn } from "@/lib/utils"
+import { routing } from "@/i18n/routing"
+
 import type { Metadata } from "next"
 
-import { routing } from "@/i18n/routing"
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL!
 
@@ -72,9 +75,12 @@ export default async function RootLayout({
       )}
       data-scroll-behavior="smooth"
     >
-      <body className="md:text-base lg:text-lg">
+      <body>
         <ThemeProvider>
-          <NextIntlClientProvider>{children}</NextIntlClientProvider>
+          <NextIntlClientProvider>
+            {children}
+            <Footer />
+          </NextIntlClientProvider>
         </ThemeProvider>
       </body>
     </html>

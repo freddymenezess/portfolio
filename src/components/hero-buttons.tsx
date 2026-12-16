@@ -11,7 +11,7 @@ export function HeroButtons() {
     <div className="flex flex-wrap items-center justify-center gap-3 lg:justify-start">
       <Button
         size="lg"
-        className="group md:text-base"
+        className="group"
         nativeButton={false}
         render={<Link href="#projects" />}
       >

@@ -29,16 +29,16 @@ export function FooterSocials() {
   const t = useTranslations("Footer")
 
   return (
-    <div className="flex flex-col gap-3">
-      <h2 className="font-semibold">{t("socials")}</h2>
+    <div className="flex flex-col place-items-start gap-3">
+      <h5 className="font-bold uppercase">{t("socials")}</h5>
 
-      <div className="flex flex-col gap-1 md:flex-col">
+      <div className="flex flex-col gap-1">
         {socialLinks.map(({ label, href, icon: Icon }) => (
           <Button
             key={label}
             variant="link"
             nativeButton={false}
-            className="inline-flex justify-start gap-2 p-0 text-primary-foreground hover:font-semibold"
+            className="inline-flex justify-start gap-2 p-0 font-normal text-primary-foreground uppercase"
             render={
               <Link
                 href={href}

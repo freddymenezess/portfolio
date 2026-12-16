@@ -1,9 +1,10 @@
 "use client"
 
+import { useTranslations } from "next-intl"
+
 import { motion } from "framer-motion"
 import { SectionContainer } from "@/components/container"
 import { SectionTitle } from "@/components/section-title"
-import { useTranslations } from "next-intl"
 import { Skills } from "@/components/skills"
 
 export default function About({ id }: { id: string }) {
@@ -13,14 +14,14 @@ export default function About({ id }: { id: string }) {
     <SectionContainer id={id} className="overflow-x-clip">
       <SectionTitle>{t("title")}</SectionTitle>
 
-      <div className="mx-auto flex flex-col gap-12 max-xl:max-w-150 xl:flex-row">
+      <div className="mx-auto flex flex-col gap-6 max-lg:max-w-150 lg:flex-row lg:justify-center">
         {/* Descrição — surge pela esquerda */}
         <motion.div
           initial={{ opacity: 0, x: -40 }}
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.7, ease: "easeOut" }}
-          className="text-sm lg:shrink-0 lg:grow-0 lg:basis-[50%] lg:text-lg"
+          className="lg:grow-0 lg:basis-[50%]"
         >
           <p className="mb-2">{t("firstDescription")}</p>
           <p>{t("secDescription")}</p>
@@ -36,7 +37,7 @@ export default function About({ id }: { id: string }) {
             delay: 0.15,
             ease: "easeOut",
           }}
-          className="min-w-0"
+          className="lg:shrink-0 lg:basis-[50%]"
         >
           <Skills />
         </motion.div>

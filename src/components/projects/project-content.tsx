@@ -14,11 +14,11 @@ export function ProjectContent({
 }: ProjectContentProps) {
   return (
     <CardContent className="flex flex-1 flex-col p-5">
-      <CardTitle className="md:text-lg text-base transition-colors duration-200 group-hover/card:text-primary lg:text-xl">
+      <CardTitle className="transition-colors duration-200 group-hover/card:text-primary">
         {title}
       </CardTitle>
 
-      <CardDescription className="flex-1 text-sm leading-relaxed md:text-base">
+      <CardDescription className="flex-1 text-sm leading-relaxed">
         {description}
       </CardDescription>
 
@@ -27,7 +27,7 @@ export function ProjectContent({
           <Badge
             key={tag}
             variant="secondary"
-            className="rounded-md border-border/70 px-2 py-0.5 font-mono text-[11px] font-normal text-muted-foreground md:text-sm"
+            className="rounded-md border-border/70 px-2 py-0.5 font-mono text-[11px] font-normal text-muted-foreground"
           >
             {tag}
           </Badge>

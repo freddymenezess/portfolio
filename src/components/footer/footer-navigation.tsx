@@ -9,7 +9,7 @@ export function FooterNavigation() {
 
   return (
     <div className="flex flex-col gap-3">
-      <h2 className="font-semibold">{t("navigation")}</h2>
+      <h5 className="font-bold uppercase">{t("navigation")}</h5>
 
       <nav aria-label={t("navigation")} className="flex flex-col gap-3 md:gap-x-14">
         {links.map((link) => {
@@ -18,7 +18,7 @@ export function FooterNavigation() {
             <Link
               key={link.href}
               href={link.href}
-              className="text-sidebar-primary-foreground hover:underline"
+              className="text-sm text-primary-foreground hover:underline uppercase"
             >
               {t(link.key)}
             </Link>

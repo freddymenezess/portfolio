@@ -12,17 +12,13 @@ export const projects: ProjectData[] = [
     id: "portfolio",
     category: "Frontend",
     tags: ["Next.js", "TypeScript", "Tailwind CSS"],
-    githubUrl: "https://github.com/teu-utilizador/portfolio",
-    liveUrl: "https://teu-portfolio.com",
+    githubUrl: "https://github.com/freddymenezess/portfolio",
+    liveUrl: "https://freddevportfolio.vercel.app/",
   },
   {
-    id: "dashboard",
+    id: "farol",
     category: "Full Stack",
-    tags: ["React", "TypeScript", "API"],
-  },
-  {
-    id: "landing-page",
-    category: "Web Design",
-    tags: ["Next.js", "Tailwind CSS", "Framer Motion"],
+    tags: ["Next.js", "Prisma", "Supabase"],
+    githubUrl: "https://github.com/freddymenezess/farol",
   },
 ]

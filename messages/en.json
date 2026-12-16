@@ -59,13 +59,9 @@
         "title": "Personal Portfolio",
         "description": "A portfolio built to showcase my projects, skills, and services."
       },
-      "dashboard": {
-        "title": "Dashboard",
-        "description": "A management interface with reusable components and a responsive experience."
-      },
-      "landing-page": {
-        "title": "Landing Page",
-        "description": "A presentation page focused on user experience and animations."
+      "farol": {
+        "title": "Farol (in development)",
+        "description": "A community for young Angolans looking to emigrate, featuring destination-based groups and verified hosts to welcome them upon arrival."
       }
     }
   },
@@ -105,8 +101,21 @@
     }
   },
   "Footer": {
-    "socials": "Find me online",
+    "socials": "Social Media",
     "rightsReserved": "All rights reserved.",
     "backToTop": "Back to top"
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "message": "The address you tried to access doesn't exist or has been moved.",
+    "back": "Back to home",
+    "projects": "View projects"
+  },
+  "Error": {
+    "label": "Error",
+    "title": "Something went wrong",
+    "message": "An unexpected problem occurred. Try again or go back home.",
+    "retry": "Try again",
+    "back": "Back to home"
   }
 }

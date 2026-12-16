@@ -39,12 +39,12 @@ export function EmailForm() {
         ease: "easeOut",
       }}
     >
-      <Card className="mx-auto w-full max-w-lg">
+      <Card className="mx-auto w-full max-w-md">
         <CardHeader className="md:text-center">
-          <CardTitle className="text-base md:text-lg lg:text-xl">
+          <CardTitle>
             {t("title")}
           </CardTitle>
-          <CardDescription className="md:text-base">
+          <CardDescription>
             {t("subtitle")}
           </CardDescription>
         </CardHeader>
@@ -56,7 +56,7 @@ export function EmailForm() {
         >
           <CardContent className="flex flex-col">
             <div className="grid gap-2">
-              <Label htmlFor="name" className="md:text-base">
+              <Label htmlFor="name">
                 {t("fields.name")}
               </Label>
               <Input
@@ -68,12 +68,10 @@ export function EmailForm() {
                 aria-describedby="name-error"
                 aria-invalid={!!state.errors?.name}
                 defaultValue={state.values?.name}
-                className="md:text-base"
               />
               <div id="name-error" aria-live="polite" aria-atomic="true">
                 {state.errors?.name?.map((error) => (
                   <p
-                    className="text-xs text-destructive md:text-sm"
                     key={error}
                   >
                     {error}
@@ -83,7 +81,7 @@ export function EmailForm() {
             </div>
 
             <div className="grid gap-2">
-              <Label htmlFor="email" className="md:text-base">
+              <Label htmlFor="email">
                 Email
               </Label>
               <Input
@@ -95,12 +93,11 @@ export function EmailForm() {
                 aria-invalid={!!state.errors?.email}
                 autoComplete="email"
                 defaultValue={state.values?.email}
-                className="md:text-base"
               />
               <div id="email-error" aria-live="polite" aria-atomic="true">
                 {state.errors?.email?.map((error) => (
                   <p
-                    className="text-xs text-destructive md:text-sm"
+                    className="text-xs text-destructive"
                     key={error}
                   >
                     {error}
@@ -110,7 +107,7 @@ export function EmailForm() {
             </div>
 
             <div className="grid gap-2">
-              <Label htmlFor="message" className="md:text-base">
+              <Label htmlFor="message">
                 {t("fields.message")}
               </Label>
               <Textarea
@@ -121,12 +118,11 @@ export function EmailForm() {
                 aria-describedby="message-error"
                 aria-invalid={!!state.errors?.message}
                 defaultValue={state.values?.message}
-                className="md:text-base"
               />
               <div id="message-error" aria-live="polite" aria-atomic="true">
                 {state.errors?.message?.map((error) => (
                   <p
-                    className="text-xs text-destructive md:text-sm"
+                    className="text-xs text-destructive"
                     key={error}
                   >
                     {error}
@@ -163,7 +159,7 @@ export function EmailForm() {
           <CardFooter className="flex-col gap-3">
             <Button
               type="submit"
-              className="w-full md:text-base"
+              className="w-full"
               disabled={isPending}
             >
               {t("fields.sendButton")}

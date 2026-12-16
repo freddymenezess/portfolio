@@ -15,7 +15,7 @@ type Skill = {
 const skills: Skill[] = [
   {
     label: "Frontend",
-    items: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Shadcn/ui"],
+    items: ["React", "Next.js", "TypeScript", "TailwindCSS", "shadcn/ui"],
   },
   {
     label: "Backend",
@@ -36,11 +36,10 @@ export function Skills() {
   return (
     <ItemGroup>
       {skills.map(({ label, items, highlight }) => (
-        <Item key={label} variant="list" role="listitem" className="lg:text-lg">
-          <ItemTitle className="lg:text-lg">{label}</ItemTitle>
+        <Item key={label} variant="list" role="listitem">
+          <ItemTitle>{label}</ItemTitle>
           <ItemDescription
             className={cn(
-              "lg:text-lg",
               highlight && "group-data-[variant=list]/item:text-primary"
             )}
           >

@@ -3,7 +3,7 @@ import { ProjectCard } from "./project-card"
 
 export function ProjectList() {
   return (
-    <div className="grid grid-cols-1 gap-6 justify-items-center xl:grid-cols-3">
+    <div className="flex flex-col items-center justify-stretch gap-6 md:flex-row md:items-stretch md:justify-center">
       {projects.map((project, index) => (
         <ProjectCard key={project.id} project={project} index={index} />
       ))}

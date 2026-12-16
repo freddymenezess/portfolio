@@ -39,29 +39,30 @@ export function SectionContainer({
   return (
     <section
       id={id}
-      className={`relative mx-auto flex min-h-svh items-center justify-center px-6 py-16 ${
-        isSecondary ? "isolate overflow-hidden bg-section-background/60" : ""
+      className={`relative mx-auto flex ditems-center justify-center px-6 py-16 ${
+        isSecondary ? "isolate overflow-hidden bg-section-background" : ""
       }`}
     >
+      
       {isSecondary && (
         <>
           {/* Transição superior */}
-          <div
+          {/* <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-x-0 top-0 z-0 h-32 bg-linear-to-b from-background via-section-background/60 to-transparent"
-          />
+            className="pointer-events-none absolute inset-x-0 top-0 z-0 h-32 bg-linear-to-b from-background via-section-background to-transparent"
+          /> */}
 
           {/* Brilho subtil no fundo */}
-          <div
+          {/* <div
             aria-hidden="true"
             className="pointer-events-none absolute inset-x-0 bottom-0 z-0 h-40 bg-linear-to-t from-primary/4 to-transparent"
-          />
+          /> */}
 
           {/* Transição inferior */}
-          <div
+          {/* <div
             aria-hidden="true"
             className="pointer-events-none absolute inset-x-0 bottom-0 z-0 h-32 bg-linear-to-t from-background via-background/10 to-transparent"
-          />
+          /> */}
         </>
       )}
 

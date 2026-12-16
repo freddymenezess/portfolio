@@ -32,7 +32,7 @@ export function ProjectHeader({
     <div className="flex min-w-0 items-center justify-between gap-3 border-b border-border/60 px-4 py-3">
       <Badge
         variant="secondary"
-        className="min-w-0 truncate border border-primary/15 bg-primary/8 text-primary md:text-sm"
+        className="min-w-0 truncate border border-primary/15 bg-primary/8 text-primary"
       >
         {category}
       </Badge>
@@ -40,18 +40,27 @@ export function ProjectHeader({
       <div className="flex shrink-0 items-center gap-2">
         {githubUrl && (
           <Tooltip>
-            <TooltipTrigger render={<Button variant="outline" size="sm" />}>
-              <Link
-                href={githubUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={t("viewCode", { title })}
-              >
-                <CodeBracketIcon className="size-4" />
-                <span className="hidden @[400px]:inline">
-                  {t("viewCodeLabel")}
-                </span>
-              </Link>
+            <TooltipTrigger
+              render={
+                <Button
+                  variant="outline"
+                  size="sm"
+                  nativeButton={false}
+                  render={
+                    <Link
+                      href={githubUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={t("viewCode", { title })}
+                    />
+                  }
+                />
+              }
+            >
+              <CodeBracketIcon className="size-4" />
+              <span className="hidden @[400px]:inline">
+                {t("viewCodeLabel")}
+              </span>
             </TooltipTrigger>
 
             <TooltipContent>
@@ -62,18 +71,26 @@ export function ProjectHeader({
 
         {liveUrl && (
           <Tooltip>
-            <TooltipTrigger render={<Button size="sm" />}>
-              <Link
-                href={liveUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={t("viewLive", { title })}
-              >
-                <ArrowTopRightOnSquareIcon className="size-4" />
-                <span className="hidden @[400px]:inline">
-                  {t("viewLiveLabel")}
-                </span>
-              </Link>
+            <TooltipTrigger
+              render={
+                <Button
+                  size="sm"
+                  nativeButton={false}
+                  render={
+                    <Link
+                      href={liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={t("viewLive", { title })}
+                    />
+                  }
+                />
+              }
+            >
+              <ArrowTopRightOnSquareIcon className="size-4" />
+              <span className="hidden @[400px]:inline">
+                {t("viewLiveLabel")}
+              </span>
             </TooltipTrigger>
 
             <TooltipContent>

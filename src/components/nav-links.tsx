@@ -23,7 +23,7 @@ export function NavLinks({ className }: { className?: string }) {
   return (
     <nav
       className={cn(
-        "flex flex-col items-stretch gap-6 bg-sidebar py-6 text-sidebar-foreground md:flex-row md:bg-transparent",
+        "flex flex-col items-stretch gap-4 bg-sidebar py-6 text-sidebar-foreground md:flex-row md:self-stretch md:bg-transparent md:py-0",
         className
       )}
     >
@@ -35,12 +35,15 @@ export function NavLinks({ className }: { className?: string }) {
             key={link.href}
             href={link.href}
             aria-current={isActive ? "location" : undefined}
-            className="group text-center text-sm font-semibold text-sidebar-foreground"
+            className={cn(
+              "group flex h-full flex-col justify-center border-b-2 border-transparent text-center text-sm font-semibold text-sidebar-foreground xl:hover:border-b-primary/40",
+              isActive && "md:border-b-primary"
+            )}
           >
             <span
               className={cn(
-                "inline-block border-b-2 border-transparent px-4 py-1 transition-all duration-300 ease-in-out group-hover:text-sidebar-primary lg:text-base",
-                isActive && "border-b-primary text-sidebar-primary"
+                "inline-block px-4 py-1 transition-all duration-300 ease-in-out group-hover:text-sidebar-primary",
+                isActive && "text-sidebar-primary"
               )}
             >
               {t(link.key)}
