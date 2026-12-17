@@ -9,7 +9,7 @@ export function BannerContent() {
       <p className="text-sm">
         {t("p")} {"\u{1F44B}"}
       </p>
-      <h1 className="group text-6xl font-extrabold">
+      <h1 className="group text-6xl font-extrabold lg:text-8xl">
         <span className="text-primary">Fullstack</span>
         <br />
         Developer

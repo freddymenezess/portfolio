@@ -13,7 +13,11 @@ import { routing } from "@/i18n/routing"
 import type { Metadata } from "next"
 
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL!
+const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ??
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : "http://localhost:3000")
 
 export async function generateMetadata({
   params,
@@ -38,23 +42,20 @@ export async function generateMetadata({
       },
     },
     openGraph: {
-      type: "website",
-      title: "Freddy | Fullstack Developer",
-      description:
-        "Construção de aplicações web completas, da interface à base de dados.",
-      images: [
-        {
-          url: "/og.jpg",
-          width: 1200,
-          height: 630,
-          alt: "Freddy, Fullstack Developer",
-        },
-      ],
-    },
-    twitter: {
-      card: "summary_large_image",
-      images: ["/og.jpg"],
-    },
+  type: "website",
+  url: `/${locale}`,
+  siteName: "Freddy Menezes",
+  title: t("title"),
+  description: t("description"),
+  locale: locale === "pt" ? "pt_PT" : "en_US",
+  images: [{ url: "/images/og.jpg", width: 1200, height: 630, alt: t("title") }],
+},
+twitter: {
+  card: "summary_large_image",
+  title: t("title"),
+  description: t("description"),
+  images: ["/images/og.jpg"],
+},
   }
 }
 

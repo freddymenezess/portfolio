@@ -25,7 +25,10 @@ export function EmailForm() {
     message: null,
     success: false,
   }
-  const [state, formAction, isPending] = useActionState(sendContact, initialState)
+  const [state, formAction, isPending] = useActionState(
+    sendContact,
+    initialState
+  )
   const t = useTranslations("Contact.form")
 
   return (
@@ -41,12 +44,8 @@ export function EmailForm() {
     >
       <Card className="mx-auto w-full max-w-md">
         <CardHeader className="md:text-center">
-          <CardTitle>
-            {t("title")}
-          </CardTitle>
-          <CardDescription>
-            {t("subtitle")}
-          </CardDescription>
+          <CardTitle>{t("title")}</CardTitle>
+          <CardDescription>{t("subtitle")}</CardDescription>
         </CardHeader>
 
         <form
@@ -56,9 +55,7 @@ export function EmailForm() {
         >
           <CardContent className="flex flex-col">
             <div className="grid gap-2">
-              <Label htmlFor="name">
-                {t("fields.name")}
-              </Label>
+              <Label htmlFor="name">{t("fields.name")}</Label>
               <Input
                 id="name"
                 name="name"
@@ -71,19 +68,13 @@ export function EmailForm() {
               />
               <div id="name-error" aria-live="polite" aria-atomic="true">
                 {state.errors?.name?.map((error) => (
-                  <p
-                    key={error}
-                  >
-                    {error}
-                  </p>
+                  <p key={error}>{error}</p>
                 ))}
               </div>
             </div>
 
             <div className="grid gap-2">
-              <Label htmlFor="email">
-                Email
-              </Label>
+              <Label htmlFor="email">Email</Label>
               <Input
                 id="email"
                 name="email"
@@ -96,10 +87,7 @@ export function EmailForm() {
               />
               <div id="email-error" aria-live="polite" aria-atomic="true">
                 {state.errors?.email?.map((error) => (
-                  <p
-                    className="text-xs text-destructive"
-                    key={error}
-                  >
+                  <p key={error} className="text-xs text-destructive">
                     {error}
                   </p>
                 ))}
@@ -107,9 +95,7 @@ export function EmailForm() {
             </div>
 
             <div className="grid gap-2">
-              <Label htmlFor="message">
-                {t("fields.message")}
-              </Label>
+              <Label htmlFor="message">{t("fields.message")}</Label>
               <Textarea
                 id="message"
                 name="message"
@@ -121,10 +107,7 @@ export function EmailForm() {
               />
               <div id="message-error" aria-live="polite" aria-atomic="true">
                 {state.errors?.message?.map((error) => (
-                  <p
-                    className="text-xs text-destructive"
-                    key={error}
-                  >
+                  <p key={error} className="text-xs text-destructive">
                     {error}
                   </p>
                 ))}
@@ -157,11 +140,7 @@ export function EmailForm() {
           </CardContent>
 
           <CardFooter className="flex-col gap-3">
-            <Button
-              type="submit"
-              className="w-full"
-              disabled={isPending}
-            >
+            <Button type="submit" className="w-full" disabled={isPending}>
               {t("fields.sendButton")}
             </Button>
           </CardFooter>
